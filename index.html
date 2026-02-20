@@ -12,7 +12,14 @@
 
     <div class="card">
         <h1>butona tıklama</h1>
-        <button>tıkla</button>
+        <button type="button">tıkla</button>
     </div>
+
+    <script>
+    // attach click handler to show an alert
+    document.querySelector('.card button').addEventListener('click', function () {
+        alert('Butona tıklandı!');
+    });
+    </script>
 </body>
 </html>
